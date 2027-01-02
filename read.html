@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Xubo Xia · Portfolio in text</title>
+<style>
+body{max-width:44rem;margin:0 auto;padding:clamp(1.25rem,5vw,4rem);background:#faf9f6;color:#17202a;font:1.0625rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+h1,h2,h3{font:normal 2rem/1.25 Georgia,serif;text-wrap:balance;margin:1.7em 0 .5em}h1{font-size:3rem;margin-top:0}h2{border-top:1px solid #d6d3ca;padding-top:.8em}h3{font-size:1.55rem}
+p:lang(zh){color:#4d524e}nav{display:flex;gap:.5em 1.25em;flex-wrap:wrap;margin:1.4em 0}a{color:#234a5e;text-underline-offset:.18em}
+blockquote{margin:0;padding:clamp(1rem,4vw,2rem);background:#efede6;white-space:pre-wrap;font-size:1rem}
+</style></head><body><main>
+<h1 lang="en-AU">Xubo Xia</h1>
+<nav><a href="https://xuboxia.github.io/">Portfolio</a><a href="https://xuboxia.github.io/?lang=zh">中文主页</a><a href="https://xuboxia.github.io/photography.html">Photographs</a><a href="https://xuboxia.github.io/cv/Xubo_Xia_CV.pdf">CV</a></nav>
+<p lang="en-AU">I study data science and finance at the University of Melbourne.</p>
+<p lang="zh-Hans">我在墨尔本大学学习数据科学和金融。</p>
+<h2 lang="en-AU">About</h2>
+<p lang="en-AU">I believe one of the best ways to show my value is to create value for others.</p>
+<p lang="zh-Hans">我始终相信，体现自我价值的最好方式之一，就是为他人创造价值。</p>
+<p lang="en-AU">That belief has guided me in every role. At CCTV, my daily shortlist helped editors decide which stories to cover. At Somerset Capital, my work directly supports the managing director. The chart I designed helps him explain where shareholders’ priorities differ.</p>
+<p lang="zh-Hans">我一直用这个标准衡量自己的工作。在央视，编导用我整理的选题清单决定当天聊什么。在 Somerset Capital，我的工作直接支持董事总经理。我设计的图表能帮他向股东说明，大家最看重的目标有哪些不同。</p>
+<h2 lang="en-AU">Codex Pencil</h2>
+<p lang="en-AU">Xiaohongshu · 小红书</p>
+<p lang="en-AU">I built Codex Pencil to send handwritten answers from my iPad to Codex without taking screenshots.</p>
+<p lang="zh-Hans">我做了一个 Mac 应用，在 iPad 上写完题就能直接发给 Codex，省去了截图和上传。</p>
+<p lang="en-AU">51,437 views / 次浏览 · 1,410 saves / 次收藏</p>
+<nav><a href="https://github.com/xuboxia/codex-pencil/blob/main/README.en.md">GitHub</a></nav>
+<h2 lang="en-AU">World Cup coverage · 世界杯节目编研</h2>
+<p lang="en-AU">CITVC · 中国国际电视总公司</p>
+<p lang="en-AU">For CCTV’s 正午聊球局, I studied how editors planned each show and developed a five-level priority scale. I built it into an AI prompt that turned transcripts of the hosts’ planning meetings into handover notes for three production teams.</p>
+<p lang="zh-Hans">在央视《正午聊球局》，我观察编导如何判断轻重缓急，归纳出五个优先级，写进 AI 提示词。AI 按这套标准把主持人策划会的录音转写稿整理成交接单，供三个制作组轮班使用。</p>
+<p lang="en-AU">I built a searchable archive of over 1,000 matches. We’re now testing an assistant that answers handover questions from shared files.</p>
+<p lang="zh-Hans">我还建了一个收录上千场比赛的数据库。实习结束后，我和团队在测试一款方便换班交接的文档问答助手。</p>
+<nav><a href="https://xuboxia.github.io/?lang=en#world">World Cup Database · Natural language query</a></nav>
+<h3 lang="en-AU">Handover prompt · English translation</h3>
+<blockquote>You’ll receive a Chinese transcript of a TV planning meeting. Turn it into a structured programme outline in JSON.
+
+Your tasks
+
+1. Summarise the main editorial judgement for the day.
+
+2. Assign each item a priority level.
+
+   * Priority 1 — Must-do items that determine the show’s quality
+   * Priority 2 — Key matches and the structure of today’s show
+   * Priority 3 — Topics to prepare in depth
+   * Priority 4 — Material to keep in reserve
+   * Priority 5 — Pacing, audience interaction and interludes
+
+3. Suggest a running order.
+
+4. Identify the main storyline for each match or key topic.
+
+5. Keep the specific details. General principles alone won’t do.
+
+6. Flag possible changes to the plan in situations like these.
+
+   * England go out
+   * Brazil go out
+   * Ronaldo starts on the bench
+   * A match goes to penalties
+   * A team advances and faces its next opponent
+   * A host nation goes out
+   * A star player is injured or returns to play
+
+7. Flag segments and techniques the team can reuse each day.
+
+   * A farewell to eliminated teams
+   * A quick montage of popular comments
+   * A Xiaohongshu interlude
+   * Sourcing stories from guests
+   * A look ahead to the next round
+   * A scoring system
+   * Backup plans for different match outcomes
+   * Knowing when to move on
+
+8. Note how today’s plan builds on the previous days’ work.
+
+9. Return valid JSON only. Omit Markdown.
+
+10. Never invent information that didn’t come up in the meeting.
+
+11. Record uncertainties in source_notes or conditional_branches.
+
+12. Retain enough detail to keep the summary specific.
+
+13. Structure the output so it can be turned into a Word document.</blockquote>
+<h2 lang="en-AU">Website design · 官网设计</h2>
+<p lang="en-AU">Somerset Capital</p>
+<p lang="en-AU">I worked closely with Somerset Capital’s managing director to design a website prototype that reflects the firm’s expertise, experience and values. I paired business owners’ questions about growth and succession with relevant case studies.</p>
+<p lang="zh-Hans">我和 Somerset Capital 的董事总经理深入讨论了公司的专长、项目经验和价值观。在官网原型里，我用相关案例回应企业主关心的增长和接班问题。</p>
+<h2 lang="en-AU">Market research &amp; analysis · 市场调研与分析</h2>
+<p lang="en-AU">Somerset Capital</p>
+<p lang="en-AU">I analysed 8,046 catalogue entries from six companies. I grouped products by family and compared them feature by feature to assess the client’s competitive advantage.</p>
+<p lang="zh-Hans">我分析了 6 家公司的 8,046 条产品目录记录，先按产品系列归类，再逐项比较同类产品的特征，评估客户的竞争优势。</p>
+<h2 lang="en-AU">Reading notes · 读书笔记</h2>
+<p lang="en-AU">Xiaohongshu · 小红书</p>
+<p lang="en-AU">I select passages from the books I read and distil the most useful ideas into short notes for Chinese readers. My most popular post was “20 Signs You’re Doing Better Than You Think”.</p>
+<p lang="zh-Hans">我从读过的书里挑出精彩段落，把我觉得最有用的观点提炼成短笔记，分享给中文读者。阅读量最高的一篇是《20 Signs You’re Doing Better Than You Think》。</p>
+<p lang="en-AU">≈130,000 views / 次浏览 · 11,200 likes / 次点赞</p>
+<h2 lang="en-AU">Experience &amp; education</h2>
+<p lang="en-AU">Somerset Capital · Intern, Melbourne · Oct 2026 – present</p>
+<p lang="zh-Hans">Somerset Capital · 实习生，墨尔本 · 2026 年 10 月至今</p>
+<p lang="en-AU">China International Television Corporation · Data &amp; Editorial Operations Intern, Beijing · Jun – Jul 2026</p>
+<p lang="zh-Hans">中国国际电视总公司 · 数据与编辑运营实习生，北京 · 2026 年 6 月至 7 月</p>
+<p lang="en-AU">Microsoft Research Asia · Summer Intern, Beijing · Jul 2023</p>
+<p lang="zh-Hans">微软亚洲研究院 · 暑期实习生，北京 · 2023 年 7 月</p>
+<p lang="en-AU">University of Melbourne · BSc, Data Science major with finance electives · Expected Dec 2027</p>
+<p lang="zh-Hans">墨尔本大学 · 理学学士，主修数据科学，选修金融 · 预计 2027 年 12 月毕业</p>
+<nav><a href="https://xuboxia.github.io/">Portfolio</a><a href="https://xuboxia.github.io/photography.html">Selected photographs</a><a href="https://xuboxia.github.io/cv/Xubo_Xia_CV.pdf">Open CV</a></nav>
+<footer><small>Portfolio · e83c2e3f492f</small></footer>
+</main></body></html>
